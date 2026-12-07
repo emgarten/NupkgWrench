@@ -16,7 +16,8 @@
 * Fixed `nupkgwrench` failing to start when installed with `dotnet tool install --allow-roll-forward`
 * Added readmes to the NupkgWrench and NupkgWrenchExe packages
 * NupkgWrench.exe in NupkgWrenchExe is now built with .NET 10
-* Update NuGet.* packages to 7.9.0
+* Remove net8.0 and net9.0 support. NupkgWrench now requires .NET 10 or later
+* Update NuGet.* packages to 8.0.0
 * Update misc dependency packages
 
 ## 5.0.0

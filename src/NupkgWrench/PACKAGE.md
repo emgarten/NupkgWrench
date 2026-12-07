@@ -4,7 +4,7 @@ NupkgWrench is a cross platform command line tool for listing and modifying nupk
 
 ## Install
 
-NupkgWrench is a .NET tool and requires the .NET 8 SDK or later.
+NupkgWrench is a .NET tool and requires the .NET 10 SDK or later.
 
 ```
 dotnet tool install -g nupkgwrench

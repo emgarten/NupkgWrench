@@ -10,7 +10,7 @@ NupkgWrench also makes it easy to search for and list nupkgs, filtering on id/ve
 
 ### Prerequisites
 
-NupkgWrench runs on Windows, Linux, and macOS. To install as a dotnet global tool, the [.NET 8.0 SDK](https://dotnet.microsoft.com/download) or later is required.
+NupkgWrench runs on Windows, Linux, and macOS. To install as a dotnet global tool, the [.NET 10 SDK](https://dotnet.microsoft.com/download) or later is required.
 
 ### Install dotnet global tool (recommended)
 1. `dotnet tool install -g nupkgwrench`
@@ -242,7 +242,7 @@ Clone the repository and run the build script for your platform:
 build.cmd
 ```
 
-The build script restores dependencies, builds the solution, runs tests, and creates NuGet packages under the `artifacts/` directory. It uses the .NET SDK version from `global.json`. If `dotnet` on your *PATH* doesn't have that SDK and the .NET 8 and 9 runtimes used by the tests, the script installs them to `.dotnet/`.
+The build script restores dependencies, builds the solution, runs tests, and creates NuGet packages under the `artifacts/` directory. It uses the .NET SDK version from `global.json`. If `dotnet` on your *PATH* doesn't have that SDK, the script installs it to `.dotnet/`.
 
 ### License
 [MIT License](https://github.com/emgarten/NupkgWrench/blob/main/LICENSE.md)

@@ -19,7 +19,7 @@ NupkgWrench runs on Windows, Linux, and macOS. To install as a dotnet global too
 In CI scripts, pin a major version so a new major release can't change your build unexpectedly:
 
 ```
-dotnet tool install -g nupkgwrench --version "5.*"
+dotnet tool install -g nupkgwrench --version "6.*"
 ```
 
 ### Install as a local tool

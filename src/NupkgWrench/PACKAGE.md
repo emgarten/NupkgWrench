@@ -13,7 +13,7 @@ dotnet tool install -g nupkgwrench
 In CI scripts, pin a major version so a new major release can't change your build unexpectedly:
 
 ```
-dotnet tool install -g nupkgwrench --version "5.*"
+dotnet tool install -g nupkgwrench --version "6.*"
 ```
 
 To pin an exact version for a repository, use a [local tool manifest](https://learn.microsoft.com/dotnet/core/tools/local-tools-how-to-use):

@@ -4,7 +4,7 @@ NupkgWrench is a cross platform command line tool for listing and modifying nupk
 
 ## Install
 
-NupkgWrench is a .NET tool and requires the .NET 8 SDK or later.
+NupkgWrench is a .NET tool and requires the .NET 10 SDK or later.
 
 ```
 dotnet tool install -g nupkgwrench
@@ -13,7 +13,7 @@ dotnet tool install -g nupkgwrench
 In CI scripts, pin a major version so a new major release can't change your build unexpectedly:
 
 ```
-dotnet tool install -g nupkgwrench --version "5.*"
+dotnet tool install -g nupkgwrench --version "6.*"
 ```
 
 To pin an exact version for a repository, use a [local tool manifest](https://learn.microsoft.com/dotnet/core/tools/local-tools-how-to-use):

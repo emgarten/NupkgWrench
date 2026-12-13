@@ -11,7 +11,7 @@
     <PackageVersion Include="NuGet.Protocol" Version="8.0.1" />
     <!-- NuGet.Packaging depends on a vulnerable version. NupkgWrench references it directly so dependabot
          keeps it updated, and transitive pinning applies it to the test projects. -->
-    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup Label="Analyzers">
